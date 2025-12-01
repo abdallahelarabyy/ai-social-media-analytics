@@ -1,0 +1,18 @@
+======================================================================
+AI-POWERED SOCIAL MEDIA ANALYTICS REPORT
+======================================================================
+
+Generated: 2025-11-30 06:36:59
+Data Source: data\processed\twitter_raw_20251130_063658_processed_20251130_063659.csv
+Total Records Analyzed: 96
+
+KEY INSIGHTS:
+----------------------------------------------------------------------
+1. 🎭 Overall sentiment is predominantly NEUTRAL (51.04%)
+2. 📊 Average engagement: 683 interactions per post
+3. 🔥 Top post received 14264 total interactions
+4. 📋 Most common topic: Topic #1 (63 posts)
+5. 🌍 Languages detected: 11 (en, ja, pt)
+6. ✨ Positive posts get 11.0% more engagement than negative ones
+
+======================================================================

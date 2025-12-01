@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Social Media Analytics Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- Header -->
+      <header class="dashboard-header">
+        <div class="header-content">
+          <h1>🤖 AI Social Media Analytics</h1>
+          <p class="subtitle">Real-time insights powered by Machine Learning</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-primary" onclick="refreshData()">
+            🔄 Refresh
+          </button>
+          <button class="btn btn-secondary" onclick="collectNewData()">
+            📊 Collect Data
+          </button>
+        </div>
+      </header>
+
+      <!-- Loading Indicator -->
+      <div id="loading" class="loading" style="display: none">
+        <div class="spinner"></div>
+        <p>Loading analytics...</p>
+      </div>
+
+      <!-- Summary Cards -->
+      <div class="summary-cards">
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <div class="card-content">
+            <h3 id="total-posts">-</h3>
+            <p>Total Posts Analyzed</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">❤️</div>
+          <div class="card-content">
+            <h3 id="total-engagement">-</h3>
+            <p>Total Engagement</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">💭</div>
+          <div class="card-content">
+            <h3 id="dominant-sentiment">-</h3>
+            <p>Dominant Sentiment</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌍</div>
+          <div class="card-content">
+            <h3 id="languages-count">-</h3>
+            <p>Languages Detected</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Charts Section -->
+      <div class="charts-grid">
+        <!-- Sentiment Distribution -->
+        <div class="chart-container">
+          <div class="chart-header">
+            <h2>Sentiment Distribution</h2>
+            <span class="chart-badge">AI-Powered</span>
+          </div>
+          <canvas id="sentimentChart"></canvas>
+        </div>
+
+        <!-- Topic Distribution -->
+        <div class="chart-container">
+          <div class="chart-header">
+            <h2>Topic Distribution</h2>
+            <span class="chart-badge">LDA Model</span>
+          </div>
+          <canvas id="topicChart"></canvas>
+        </div>
+
+        <!-- Engagement Analysis -->
+        <div class="chart-container">
+          <div class="chart-header">
+            <h2>Engagement Metrics</h2>
+            <span class="chart-badge">Predictive ML</span>
+          </div>
+          <canvas id="engagementChart"></canvas>
+        </div>
+
+        <!-- Keywords Cloud -->
+        <div class="chart-container">
+          <div class="chart-header">
+            <h2>Top Keywords</h2>
+            <span class="chart-badge">TF-IDF</span>
+          </div>
+          <div id="keywordsContainer" class="keywords-container"></div>
+        </div>
+      </div>
+
+      <!-- Topics Details -->
+      <div class="topics-section">
+        <h2>🔍 Discovered Topics</h2>
+        <div id="topicsGrid" class="topics-grid"></div>
+      </div>
+
+      <!-- Insights Section -->
+      <div class="insights-section">
+        <h2>💡 AI-Generated Insights</h2>
+        <div id="insightsContainer" class="insights-container"></div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="dashboard-footer">
+        <p>
+          Built with FastAPI, Machine Learning & NLP | Last updated:
+          <span id="last-updated">-</span>
+        </p>
+      </footer>
+    </div>
+
+    <script src="/static/main.js"></script>
+  </body>
+</html>

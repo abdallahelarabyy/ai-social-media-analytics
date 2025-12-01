@@ -1,0 +1,229 @@
+{
+  "sentiment_analysis": {
+    "distribution": {
+      "neutral": 62,
+      "positive": 20,
+      "negative": 18
+    },
+    "percentages": {
+      "neutral": 62.0,
+      "positive": 20.0,
+      "negative": 18.0
+    },
+    "avg_vader_score": 0.02385900000000001,
+    "avg_textblob_score": 0.017285714285714283
+  },
+  "topic_modeling": {
+    "n_topics": 5,
+    "topics": [
+      {
+        "topic_id": 1,
+        "keywords": [
+          "ai",
+          "rt",
+          "want",
+          "used",
+          "replier",
+          "media",
+          "auto",
+          "marketing",
+          "create",
+          "amp"
+        ],
+        "keyword_string": "ai, rt, want, used, replier, media, auto, marketing, create, amp"
+      },
+      {
+        "topic_id": 2,
+        "keywords": [
+          "rt",
+          "ai",
+          "eu",
+          "people",
+          "com",
+          "aqui",
+          "political",
+          "point",
+          "thriller",
+          "imperialism"
+        ],
+        "keyword_string": "rt, ai, eu, people, com, aqui, political, point, thriller, imperialism"
+      },
+      {
+        "topic_id": 3,
+        "keywords": [
+          "rt",
+          "alpha",
+          "aí",
+          "vai",
+          "por",
+          "hexatombe",
+          "eu",
+          "tokens",
+          "que",
+          "um"
+        ],
+        "keyword_string": "rt, alpha, aí, vai, por, hexatombe, eu, tokens, que, um"
+      },
+      {
+        "topic_id": 4,
+        "keywords": [
+          "ai",
+          "jai",
+          "like",
+          "rt",
+          "slop",
+          "look",
+          "je",
+          "que",
+          "copilot",
+          "use"
+        ],
+        "keyword_string": "ai, jai, like, rt, slop, look, je, que, copilot, use"
+      },
+      {
+        "topic_id": 5,
+        "keywords": [
+          "que",
+          "não",
+          "uma",
+          "pra",
+          "aí",
+          "merda",
+          "ser",
+          "um",
+          "isso",
+          "verme"
+        ],
+        "keyword_string": "que, não, uma, pra, aí, merda, ser, um, isso, verme"
+      }
+    ]
+  },
+  "keyword_extraction": {
+    "n_keywords": 20,
+    "keywords": [
+      {
+        "keyword": "rt",
+        "score": 0.3665590688165757
+      },
+      {
+        "keyword": "ai",
+        "score": 0.34982336899997335
+      },
+      {
+        "keyword": "rt ai",
+        "score": 0.061742661065573315
+      },
+      {
+        "keyword": "que",
+        "score": 0.05730274877884763
+      },
+      {
+        "keyword": "aí",
+        "score": 0.05053981209826626
+      },
+      {
+        "keyword": "look",
+        "score": 0.04416069393822519
+      },
+      {
+        "keyword": "like",
+        "score": 0.042408518971163774
+      },
+      {
+        "keyword": "people",
+        "score": 0.03648147699709477
+      },
+      {
+        "keyword": "jai",
+        "score": 0.034822489594139826
+      },
+      {
+        "keyword": "eu",
+        "score": 0.034491632195704586
+      },
+      {
+        "keyword": "want",
+        "score": 0.029834637575384335
+      },
+      {
+        "keyword": "não",
+        "score": 0.02785391740203912
+      },
+      {
+        "keyword": "ai used",
+        "score": 0.022069258281359874
+      },
+      {
+        "keyword": "used",
+        "score": 0.022069258281359874
+      },
+      {
+        "keyword": "pra",
+        "score": 0.017930481196096748
+      },
+      {
+        "keyword": "isso",
+        "score": 0.01444608140329377
+      },
+      {
+        "keyword": "ser",
+        "score": 0.01006067325387908
+      },
+      {
+        "keyword": "uma",
+        "score": 0.009679600783447408
+      },
+      {
+        "keyword": "theft",
+        "score": 0.009461742974496925
+      },
+      {
+        "keyword": "merda",
+        "score": 0.008223460189445427
+      }
+    ]
+  },
+  "engagement_prediction": {
+    "r2_score": 0.9547957811292921,
+    "rmse": 3812.896685399791,
+    "mean_actual": 4741.15,
+    "mean_predicted": 4722.317320079185,
+    "feature_importance": [
+      {
+        "feature": "topic_confidence",
+        "importance": 0.479616992054757
+      },
+      {
+        "feature": "textblob_score",
+        "importance": 0.14912228686051707
+      },
+      {
+        "feature": "dominant_topic",
+        "importance": 0.1396869380929162
+      },
+      {
+        "feature": "text_length",
+        "importance": 0.08896422467886025
+      },
+      {
+        "feature": "char_per_word",
+        "importance": 0.0888640775525546
+      },
+      {
+        "feature": "vader_score",
+        "importance": 0.03200112571783052
+      },
+      {
+        "feature": "word_count",
+        "importance": 0.021744355042564428
+      }
+    ]
+  },
+  "insights": [
+    "🎭 Overall sentiment is predominantly NEUTRAL (62.0%)",
+    "📊 Average engagement: 3232 interactions per post",
+    "🔥 Top post received 82701 total interactions",
+    "📋 Most common topic: Topic #1 (53 posts)",
+    "🌍 Languages detected: 13 (en, ja, pt)"
+  ]
+}

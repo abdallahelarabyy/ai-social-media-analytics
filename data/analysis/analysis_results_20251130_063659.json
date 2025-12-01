@@ -1,0 +1,230 @@
+{
+  "sentiment_analysis": {
+    "distribution": {
+      "neutral": 49,
+      "positive": 31,
+      "negative": 16
+    },
+    "percentages": {
+      "neutral": 51.04,
+      "positive": 32.29,
+      "negative": 16.67
+    },
+    "avg_vader_score": 0.061099999999999995,
+    "avg_textblob_score": 0.035418564363876866
+  },
+  "topic_modeling": {
+    "n_topics": 5,
+    "topics": [
+      {
+        "topic_id": 1,
+        "keywords": [
+          "rt",
+          "ai",
+          "não",
+          "app",
+          "pics",
+          "waifu",
+          "create",
+          "di",
+          "real",
+          "amp"
+        ],
+        "keyword_string": "rt, ai, não, app, pics, waifu, create, di, real, amp"
+      },
+      {
+        "topic_id": 2,
+        "keywords": [
+          "ai",
+          "rt",
+          "like",
+          "art",
+          "eu",
+          "generated",
+          "não",
+          "make",
+          "good",
+          "video"
+        ],
+        "keyword_string": "ai, rt, like, art, eu, generated, não, make, good, video"
+      },
+      {
+        "topic_id": 3,
+        "keywords": [
+          "ai",
+          "di",
+          "jumped",
+          "make",
+          "internet",
+          "real",
+          "build",
+          "amp",
+          "eles",
+          "fast"
+        ],
+        "keyword_string": "ai, di, jumped, make, internet, real, build, amp, eles, fast"
+      },
+      {
+        "topic_id": 4,
+        "keywords": [
+          "want",
+          "ai",
+          "dan",
+          "rt",
+          "write",
+          "jobs",
+          "just",
+          "think",
+          "know",
+          "people"
+        ],
+        "keyword_string": "want, ai, dan, rt, write, jobs, just, think, know, people"
+      },
+      {
+        "topic_id": 5,
+        "keywords": [
+          "rt",
+          "je",
+          "ฝาก",
+          "รบ",
+          "aí",
+          "nano",
+          "pro",
+          "banana",
+          "ยสใหมแจกหนก",
+          "เวบตรงอตตราการแจก"
+        ],
+        "keyword_string": "rt, je, ฝาก, รบ, aí, nano, pro, banana, ยสใหมแจกหนก, เวบตรงอตตราการแจก"
+      }
+    ]
+  },
+  "keyword_extraction": {
+    "n_keywords": 20,
+    "keywords": [
+      {
+        "keyword": "rt",
+        "score": 0.33256409986881663
+      },
+      {
+        "keyword": "ai",
+        "score": 0.3291917481706388
+      },
+      {
+        "keyword": "rt ai",
+        "score": 0.06202673717306805
+      },
+      {
+        "keyword": "real",
+        "score": 0.04315291705932434
+      },
+      {
+        "keyword": "banana",
+        "score": 0.042516045242698836
+      },
+      {
+        "keyword": "like",
+        "score": 0.04174265294500215
+      },
+      {
+        "keyword": "aí",
+        "score": 0.04103502198711173
+      },
+      {
+        "keyword": "just",
+        "score": 0.039210748370989826
+      },
+      {
+        "keyword": "make",
+        "score": 0.03655825089166681
+      },
+      {
+        "keyword": "não",
+        "score": 0.0341447097388083
+      },
+      {
+        "keyword": "good",
+        "score": 0.02755362323705543
+      },
+      {
+        "keyword": "video",
+        "score": 0.027024304821614442
+      },
+      {
+        "keyword": "create",
+        "score": 0.026117123158663123
+      },
+      {
+        "keyword": "amp",
+        "score": 0.02352488141063494
+      },
+      {
+        "keyword": "gente",
+        "score": 0.022383752099389753
+      },
+      {
+        "keyword": "pics waifu",
+        "score": 0.022010672615159075
+      },
+      {
+        "keyword": "je",
+        "score": 0.020294038863664973
+      },
+      {
+        "keyword": "di",
+        "score": 0.01961842402013049
+      },
+      {
+        "keyword": "ฝาก",
+        "score": 0.014636029449486072
+      },
+      {
+        "keyword": "รบ",
+        "score": 0.014636029449486072
+      }
+    ]
+  },
+  "engagement_prediction": {
+    "r2_score": -0.796856666652989,
+    "rmse": 2095.4909259155957,
+    "mean_actual": 622.05,
+    "mean_predicted": 712.4240040435197,
+    "feature_importance": [
+      {
+        "feature": "vader_score",
+        "importance": 0.3075142536304699
+      },
+      {
+        "feature": "textblob_score",
+        "importance": 0.25098369355263356
+      },
+      {
+        "feature": "topic_confidence",
+        "importance": 0.15697061568870807
+      },
+      {
+        "feature": "word_count",
+        "importance": 0.07600083461628433
+      },
+      {
+        "feature": "char_per_word",
+        "importance": 0.07555110267641979
+      },
+      {
+        "feature": "text_length",
+        "importance": 0.06944598185122712
+      },
+      {
+        "feature": "dominant_topic",
+        "importance": 0.06353351798425713
+      }
+    ]
+  },
+  "insights": [
+    "🎭 Overall sentiment is predominantly NEUTRAL (51.04%)",
+    "📊 Average engagement: 683 interactions per post",
+    "🔥 Top post received 14264 total interactions",
+    "📋 Most common topic: Topic #1 (63 posts)",
+    "🌍 Languages detected: 11 (en, ja, pt)",
+    "✨ Positive posts get 11.0% more engagement than negative ones"
+  ]
+}
