@@ -39,11 +39,11 @@ class DataProcessor:
         # Remove HTML tags
         text = re.sub(r'<.*?>', '', text)
 
-        # Remove extra whitespace
-        text = re.sub(r'\s+', ' ', text).strip()
-
-        # Remove special characters but keep basic punctuation
+        # Remove special characters (emojis, symbols) but keep basic punctuation
         text = re.sub(r'[^\w\s.,!?-]', '', text)
+
+        # Remove extra whitespace (last, so removed characters leave no double spaces)
+        text = re.sub(r'\s+', ' ', text).strip()
 
         return text
 

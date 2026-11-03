@@ -18,8 +18,15 @@ import nltk
 from pathlib import Path
 from datetime import datetime
 import json
+import sys
 import warnings
 warnings.filterwarnings('ignore')
+
+# The console output uses emojis; on Windows a redirected stdout defaults to a
+# legacy code page and would raise UnicodeEncodeError, so force UTF-8.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
 
 # Sentiment Analysis
 

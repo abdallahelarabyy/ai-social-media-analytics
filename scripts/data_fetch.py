@@ -10,6 +10,13 @@ import praw
 from datetime import datetime
 from dotenv import load_dotenv
 from pathlib import Path
+import sys
+
+# The console output uses emojis; on Windows a redirected stdout defaults to a
+# legacy code page and would raise UnicodeEncodeError, so force UTF-8.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
 
 # Load environment variables
 load_dotenv()

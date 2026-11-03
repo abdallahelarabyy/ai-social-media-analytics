@@ -1,5 +1,7 @@
 # AI Social Media Analytics
 
+[![tests](https://github.com/abdallahelarabyy/ai-social-media-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/abdallahelarabyy/ai-social-media-analytics/actions/workflows/tests.yml)
+
 An end-to-end pipeline and web dashboard that collects social media posts, analyzes them with NLP and machine learning, and shows the results as live insights.
 
 Enter a keyword in the dashboard. The app fetches recent posts from Twitter/X, cleans them, and then runs sentiment analysis, topic modeling, keyword extraction and engagement prediction on them.
@@ -71,6 +73,15 @@ python scripts/data_fetch.py     # collect + preprocess (choose Twitter, Reddit 
 python scripts/nlp_analysis.py   # analyze the most recent processed file
 ```
 
+### Running the tests
+
+```bash
+pip install pytest httpx
+pytest
+```
+
+The tests run the full pipeline (preprocessing, sentiment, topics, keywords, engagement model) on synthetic posts. They also test the API against the sample results, so no social media credentials are needed.
+
 ## API Endpoints
 
 | Method | Endpoint | Description |
@@ -114,6 +125,7 @@ The raw posts are not included in the repository because they contain other user
 ├── templates/index.html   # Dashboard page
 ├── static/                # Dashboard JS + CSS
 ├── data/analysis/         # Sample aggregate results
+├── tests/                 # Pytest suite (runs on GitHub Actions)
 ├── requirements.txt
 └── .env.example
 ```
