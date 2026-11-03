@@ -1,1 +1,13 @@
-.env 
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Collected social media data (per-post text and usernames: do not commit)
+data/raw/
+data/processed/
+data/analysis/analyzed_data_*.csv

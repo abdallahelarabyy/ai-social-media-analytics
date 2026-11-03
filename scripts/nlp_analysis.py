@@ -28,11 +28,13 @@ warnings.filterwarnings('ignore')
 # ML for Engagement Prediction
 
 # Download required NLTK data
-try:
-    nltk.data.find('tokenizers/punkt')
-except LookupError:
-    nltk.download('punkt', quiet=True)
-    nltk.download('stopwords', quiet=True)
+for resource, path in [('punkt', 'tokenizers/punkt'),
+                       ('punkt_tab', 'tokenizers/punkt_tab'),  # required by nltk >= 3.9
+                       ('stopwords', 'corpora/stopwords')]:
+    try:
+        nltk.data.find(path)
+    except LookupError:
+        nltk.download(resource, quiet=True)
 
 
 class SocialMediaAnalyzer:
